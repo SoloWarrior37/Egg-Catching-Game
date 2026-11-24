@@ -76,5 +76,8 @@ public class GameManager : MonoBehaviour
 
         //creates a point for the egg to span at
         Vector3 spawnPosition = new Vector3(randomX, spawnY, 0);
+
+        //spawn random egg between max & min egg ranges
+        Instantiate(theEggs[Random.Range(0, theEggs.Length)], spawnPosition, Quaternion.identity);
     }
 }
