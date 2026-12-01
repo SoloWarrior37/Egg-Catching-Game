@@ -367,7 +367,13 @@ MonoBehaviour:
   eggTimerMax: 5
   eggTimerMin: 2
   eggTimerCurrent: 0
-  theEggs: []
+  theEggs:
+  - {fileID: 2164003625395172546, guid: a05c187f6cc765c40a81f8b3fb4ac9ae, type: 3}
+  - {fileID: 2164003625395172546, guid: 25ac240c53f8b7642b24163fb1f9680f, type: 3}
+  - {fileID: 2164003625395172546, guid: a36d2d99805dab44ba7bc0925b775b22, type: 3}
+  - {fileID: 2164003625395172546, guid: df4ca177f9cf4b34ca42b77ba1746259, type: 3}
+  - {fileID: 2164003625395172546, guid: 4a014b862a3ab4e4580c8d6b89a8c05e, type: 3}
+  - {fileID: 2164003625395172546, guid: ad5385aeaa8a6dd409a13ab384ff7e7b, type: 3}
 --- !u!4 &1002113538
 Transform:
   m_ObjectHideFlags: 0
