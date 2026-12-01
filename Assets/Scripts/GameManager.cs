@@ -1,4 +1,6 @@
 using UnityEngine;
+using TMPro;
+using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
@@ -24,6 +26,10 @@ public class GameManager : MonoBehaviour
 
     //position to spawn on the Y axis for the eggs
     private float spawnY;
+
+    //text holders for the score and timer
+    public TextMeshProUGUI scoreText;
+    public TextMeshProUGUI timerText;
     
     void Start()
     {
@@ -60,6 +66,17 @@ public class GameManager : MonoBehaviour
         {
             spawnEgg();
         }
+
+        if(endGameTimerCurrent <= 0)
+        {
+            SceneManager.LoadScene(0);
+        }
+
+        //updating the current value of the scoreText
+        scoreText.text = "Score: " + score;
+
+        //updating the current value of the timer Text. We convert it to string & format it to 2dp
+        timerText.text = "Time Remaining: " + endGameTimerCurrent.ToString("F2");
     }
 
 
